@@ -31,3 +31,9 @@
 # Ignore key files for decrypting credentials and more.
 /config/*.key
 
+# Ignore local PostgreSQL data and logs 
+# Ignore local PostgreSQL data and logs 
+.postgres_data/ 
+logfile 
+postmaster.opts 
+postmaster.pid 

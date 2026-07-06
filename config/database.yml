@@ -88,8 +88,8 @@ production:
   primary: &primary_production
   <<: *default
   database: purchase_approval_app_staging
-  username: <%= ENV.fetch("STAGING_DB_USERNAME") %>
-  password: <%= ENV.fetch("STAGING_DB_PASSWORD") %>
+  username: <%= ENV["STAGING_DB_USERNAME"] || "postgres" %>
+  password: <%= ENV["STAGING_DB_PASSWORD"] || nil %>
   cache:
     <<: *primary_production
     database: purchase_approval_app_production_cache
